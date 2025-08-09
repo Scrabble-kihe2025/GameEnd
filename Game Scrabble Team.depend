@@ -1,0 +1,117 @@
+# depslib dependency file v1.0
+1754272220 source:c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\main.cpp
+	"Game.h"
+
+1754714584 source:c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\board.cpp
+	"Board.h"
+	<iostream>
+
+1754709244 c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\board.h
+	<SDL.h>
+	<SDL_image.h>
+	<vector>
+	<map>
+	"Constant.h"
+	"Tile.h"
+
+1754714420 c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\constant.h
+
+1754708792 c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\tile.h
+
+1754708792 c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\game.h
+	<SDL.h>
+	<SDL_ttf.h>
+	<vector>
+	<map>
+	<string>
+	"Board.h"
+	"TileBag.h"
+	"Dictionary.h"
+
+1754709397 source:c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\game.cpp
+	"Game.h"
+	"Constant.h"
+	<iostream>
+	<string>
+	<algorithm>
+	"TileBag.h"
+
+1754545395 c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\tilebag.h
+	<vector>
+	<random>
+	"Tile.h"
+
+1754704524 source:c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\tilebag.cpp
+	"TileBag.h"
+	<algorithm>
+	<chrono>
+	<tuple>
+
+1754545446 c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\dictionary.h
+	<string>
+	<unordered_set>
+
+1754545595 source:c:\users\tranb\onedrive\taÌi liêòu\test\game scrabble team\dictionary.cpp
+	"Dictionary.h"
+	<fstream>
+	<iostream>
+	<algorithm>
+
+1754744279 source:c:\users\this pc\onedrive\desktop\end\long-main\board.cpp
+	"Board.h"
+	<iostream>
+
+1754744279 c:\users\this pc\onedrive\desktop\end\long-main\board.h
+	<SDL.h>
+	<SDL_image.h>
+	<vector>
+	<map>
+	"Constant.h"
+	"Tile.h"
+
+1754744279 c:\users\this pc\onedrive\desktop\end\long-main\constant.h
+
+1754716029 c:\users\this pc\onedrive\desktop\end\long-main\tile.h
+
+1754744279 source:c:\users\this pc\onedrive\desktop\end\long-main\dictionary.cpp
+	"Dictionary.h"
+	<fstream>
+	<iostream>
+	<algorithm>
+
+1754716029 c:\users\this pc\onedrive\desktop\end\long-main\dictionary.h
+	<string>
+	<unordered_set>
+
+1754744039 source:c:\users\this pc\onedrive\desktop\end\long-main\game.cpp
+	"Game.h"
+	"Constant.h"
+	<iostream>
+	<string>
+	<algorithm>
+	"TileBag.h"
+
+1754744279 c:\users\this pc\onedrive\desktop\end\long-main\game.h
+	<SDL.h>
+	<SDL_ttf.h>
+	<vector>
+	<map>
+	<string>
+	"Board.h"
+	"TileBag.h"
+	"Dictionary.h"
+
+1754716029 c:\users\this pc\onedrive\desktop\end\long-main\tilebag.h
+	<vector>
+	<random>
+	"Tile.h"
+
+1754716029 source:c:\users\this pc\onedrive\desktop\end\long-main\main.cpp
+	"Game.h"
+
+1754716029 source:c:\users\this pc\onedrive\desktop\end\long-main\tilebag.cpp
+	"TileBag.h"
+	<algorithm>
+	<chrono>
+	<tuple>
+
