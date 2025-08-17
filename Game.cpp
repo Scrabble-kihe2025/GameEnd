@@ -71,7 +71,7 @@ bool Game::initMenu() {
     m_menuBackgroundTexture = IMG_LoadTexture(m_renderer, "assets/Background.png");
     if (!m_menuBackgroundTexture) return false;
 
-    m_textColor = {255, 255, 255, 255};
+    m_textColor = {255, 255, 0, 255};
     m_highlightColor = {255, 255, 0, 255};
 
     m_menuTextures["pvp"] = createTextTexture(m_font, "START", m_textColor, m_renderer);
@@ -83,7 +83,7 @@ bool Game::initMenu() {
     SDL_QueryTexture(m_menuTextures["pvp"], NULL, NULL, &w, &h);
     m_menuRects["pvp"] = {(SCREEN_WIDTH - w) / 2, 300, w, h};
     SDL_QueryTexture(m_menuTextures["guide"], NULL, NULL, &w, &h);
-    m_menuRects["guide"] = {(SCREEN_WIDTH - w) / 2, 400, w, h};
+    m_menuRects["guide"] = {(SCREEN_WIDTH - w) / 2, 500, w, h};
 
     m_guideTexture = IMG_LoadTexture(m_renderer, "assets/guide.jpg");
     if (!m_guideTexture) {
@@ -467,7 +467,7 @@ bool Game::initGameAssets() {
         }
         int w, h;
         SDL_QueryTexture(m_scoresPopupTexture, NULL, NULL, &w, &h);
-        m_scoresPopupRect = {(SCREEN_WIDTH - w) / 2, (SCREEN_HEIGHT - h) / 2, w, h};
+        m_scoresPopupRect = {15,15,w,h};
     }
 
     m_currentPlayer = 1;
@@ -716,7 +716,7 @@ void Game::setGameMessage(const string& text) {
 void Game::renderHUD() {
     SDL_Color white = {255, 255, 255, 255};
     SDL_Color yellow = {255, 255, 0, 255};
-    SDL_Color mess = {0, 0, 0, 255};
+    SDL_Color mess = {255, 0, 0, 255};
     Uint32 timeElapsed = SDL_GetTicks() - m_turnStartTime;
     Uint32 timeLeft = (TURN_DURATION > timeElapsed) ? (TURN_DURATION - timeElapsed) : 0;
     int secondsLeft = timeLeft / 1000;
@@ -789,17 +789,6 @@ void Game::endGame() {
 
     int p2RemainingScore = 0;
     for (const auto& tile : m_player2Rack) { p2RemainingScore += tile.value; }
-
-    if (m_player1Rack.empty()) {
-        m_player1Score += p2RemainingScore;
-        m_player2Score -= p2RemainingScore;
-    } else if (m_player2Rack.empty()) {
-        m_player2Score += p1RemainingScore;
-        m_player1Score -= p1RemainingScore;
-    } else { // Hết game do pass
-        m_player1Score -= p1RemainingScore;
-        m_player2Score -= p2RemainingScore;
-    }
 }
 
 void Game::renderGameOver() {
